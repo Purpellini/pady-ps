@@ -1,0 +1,40 @@
+{
+ "src": "/sessions/rcw-014yfsocxuzhzkfigoq7pzhc/mnt/panel_animated_pad/petle/t5_03_dante_w_czerwieni/petla.json",
+ "title": "Dante w czerwieni",
+ "game": "Devil May Cry 5",
+ "platform": "ps",
+ "opts": {
+  "zoom": 152,
+  "x": 0,
+  "y": 205,
+  "fill": "edgefade",
+  "squash": 1.0,
+  "shoulder_dark": 0.92,
+  "shoulder_tint": [
+   20,
+   22,
+   26
+  ],
+  "buttons_dark": 0.88,
+  "buttons_tint": [
+   20,
+   22,
+   26
+  ],
+  "bg_dark": 0,
+  "vignette": 0,
+  "keep_logo": false,
+  "outline": [
+   255,
+   255,
+   255
+  ],
+  "outline_strength": 1.0
+ },
+ "loop": {
+  "start": 45.667,
+  "length": 5.0,
+  "crossfade": 0.5
+ },
+ "created": "2026-12-20 03:40:43"
+}

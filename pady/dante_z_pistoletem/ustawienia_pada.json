@@ -1,0 +1,40 @@
+{
+ "src": "/sessions/rcw-014yfsocxuzhzkfigoq7pzhc/mnt/panel_animated_pad/petle/t5_02_dante_z_pistoletem/petla.json",
+ "title": "Dante z pistoletem",
+ "game": "Devil May Cry 5",
+ "platform": "ps",
+ "opts": {
+  "zoom": 120,
+  "x": -169,
+  "y": 79,
+  "fill": "edgefade",
+  "squash": 1.0,
+  "shoulder_dark": 0.92,
+  "shoulder_tint": [
+   20,
+   22,
+   26
+  ],
+  "buttons_dark": 0.88,
+  "buttons_tint": [
+   20,
+   22,
+   26
+  ],
+  "bg_dark": 0,
+  "vignette": 0,
+  "keep_logo": false,
+  "outline": [
+   255,
+   255,
+   255
+  ],
+  "outline_strength": 1.0
+ },
+ "loop": {
+  "start": 0.667,
+  "length": 3.5,
+  "crossfade": 0.5
+ },
+ "created": "2026-12-20 03:40:02"
+}

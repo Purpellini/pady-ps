@@ -1,0 +1,40 @@
+{
+ "src": "/sessions/rcw-014yfsocxuzhzkfigoq7pzhc/mnt/panel_animated_pad/petle/t5_00_malenia/petla.json",
+ "title": "Malenia, Ostrze Miquelli",
+ "game": "Elden Ring",
+ "platform": "ps",
+ "opts": {
+  "zoom": 135,
+  "x": 274,
+  "y": 96,
+  "fill": "edgefade",
+  "squash": 1.0,
+  "shoulder_dark": 0.92,
+  "shoulder_tint": [
+   20,
+   22,
+   26
+  ],
+  "buttons_dark": 0.88,
+  "buttons_tint": [
+   20,
+   22,
+   26
+  ],
+  "bg_dark": 0,
+  "vignette": 0,
+  "keep_logo": false,
+  "outline": [
+   255,
+   255,
+   255
+  ],
+  "outline_strength": 1.0
+ },
+ "loop": {
+  "start": 12.417,
+  "length": 5.0,
+  "crossfade": 1.5
+ },
+ "created": "2026-12-20 03:39:17"
+}
