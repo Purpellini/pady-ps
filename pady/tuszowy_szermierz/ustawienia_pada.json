@@ -1,0 +1,138 @@
+{
+ "kolory_przyciskow": {
+  "sym": "#ffffff",
+  "ring": "#ffffff",
+  "abxy": "#1e6ffd",
+  "r_abxy": "#ffffff",
+  "f_abxy": {
+   "type": "linear",
+   "stops": [
+    {
+     "p": 0.125,
+     "c": "#1e6ffd"
+    },
+    {
+     "p": 0.833,
+     "c": "#042861"
+    }
+   ],
+   "angle": 135,
+   "scope": "button",
+   "mix": "oklab",
+   "x1": 0,
+   "y1": 1.1102230246251565e-16,
+   "x2": 1,
+   "y2": 0.9999999999999999
+  },
+  "dpad": "#1e6ffd",
+  "r_dpad": "#ffffff",
+  "f_dpad": {
+   "type": "linear",
+   "stops": [
+    {
+     "p": 0.125,
+     "c": "#1e6ffd"
+    },
+    {
+     "p": 0.833,
+     "c": "#042861"
+    }
+   ],
+   "angle": 135,
+   "scope": "button",
+   "mix": "oklab",
+   "x1": 0,
+   "y1": 1.1102230246251565e-16,
+   "x2": 1,
+   "y2": 0.9999999999999999
+  },
+  "bump": "#1e6ffd",
+  "r_bump": "#ffffff",
+  "f_bump": {
+   "type": "linear",
+   "stops": [
+    {
+     "p": 0.125,
+     "c": "#1e6ffd"
+    },
+    {
+     "p": 0.833,
+     "c": "#042861"
+    }
+   ],
+   "angle": 135,
+   "scope": "button",
+   "mix": "oklab",
+   "x1": 0,
+   "y1": 1.1102230246251565e-16,
+   "x2": 1,
+   "y2": 0.9999999999999999
+  },
+  "trig": "#1e6ffd",
+  "r_trig": "#ffffff",
+  "f_trig": {
+   "type": "linear",
+   "stops": [
+    {
+     "p": 0.125,
+     "c": "#1e6ffd"
+    },
+    {
+     "p": 0.833,
+     "c": "#042861"
+    }
+   ],
+   "angle": 135,
+   "scope": "button",
+   "mix": "oklab",
+   "x1": 0,
+   "y1": 1.1102230246251565e-16,
+   "x2": 1,
+   "y2": 0.9999999999999999
+  },
+  "opt": "#1e6ffd",
+  "r_opt": "#ffffff",
+  "f_opt": {
+   "type": "linear",
+   "stops": [
+    {
+     "p": 0.125,
+     "c": "#1e6ffd"
+    },
+    {
+     "p": 0.833,
+     "c": "#042861"
+    }
+   ],
+   "angle": 135,
+   "scope": "button",
+   "mix": "oklab",
+   "x1": 0,
+   "y1": 1.1102230246251565e-16,
+   "x2": 1,
+   "y2": 0.9999999999999999
+  },
+  "stick": "#1e6ffd",
+  "r_stick": "#ffffff",
+  "f_stick": {
+   "type": "linear",
+   "stops": [
+    {
+     "p": 0.125,
+     "c": "#1e6ffd"
+    },
+    {
+     "p": 0.833,
+     "c": "#042861"
+    }
+   ],
+   "angle": 135,
+   "scope": "button",
+   "mix": "oklab",
+   "x1": 0,
+   "y1": 1.1102230246251565e-16,
+   "x2": 1,
+   "y2": 0.9999999999999999
+  }
+ }
+}
